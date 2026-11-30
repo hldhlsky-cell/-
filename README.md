@@ -75,3 +75,18 @@ docker compose config --quiet                 # compose.yaml 파일 문법 및 �
 # 서비스 종료 및 볼륨 삭제
 docker compose down                           # 컨테이너 및 네트워크 정지/삭제 (데이터 유지)
 docker compose down -v                        # 컨테이너, 네트워크 및 볼륨까지 완전 삭제
+
+---
+
+# 9~13주차
+
+![파이프라인](images/overview-pipeline.png)
+
+| 주차 | 주제 | 기록 |
+|---|---|---|
+| 9 | 쿠버네티스, 자가 치유 | [week09](week09/README.md) |
+| 10 | Deployment, Service, 롤링 업데이트 | [week10](week10/README.md) |
+| 11 | ConfigMap, Secret, Probe | [week11](week11/README.md) |
+| 12 | GitHub Actions | [week12](week12/README.md) |
+| 13 | GitOps, Argo CD, 모니터링 | [week13](week13/README.md) |
+| 발표 | 결과와 트러블슈팅 | [project](project/README.md) |
